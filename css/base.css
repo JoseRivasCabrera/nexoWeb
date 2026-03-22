@@ -1,0 +1,40 @@
+/* ═══════════════════════════════════════════════
+   BASE.CSS – Reset, variables, tipografía global
+   Instituto Nexo CR
+   ═══════════════════════════════════════════════ */
+
+/* ── RESET ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; cursor: inherit; }
+a, button, [role="button"], label, select { cursor: pointer; }
+
+/* ── VARIABLES ── */
+:root {
+  --blue:         #1B3FBF;
+  --blue-dark:    #122d8a;
+  --blue-light:   #e8edfb;
+  --orange:       #E84511;
+  --orange-light: #fef0eb;
+  --text:         #1a1a2e;
+  --muted:        #5a5a72;
+  --bg:           #f8f9fc;
+  --white:        #ffffff;
+  --border:       #e0e4f0;
+  --nav-h: 4rem;
+}
+
+/* ── BASE HTML/BODY ── */
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ── ANIMACIONES GLOBALES ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

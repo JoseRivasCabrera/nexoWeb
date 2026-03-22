@@ -1,0 +1,92 @@
+/* ═══════════════════════════════════════════════
+   INGLES.CSS – Estilos exclusivos de ingles.html
+   Instituto Nexo CR
+   ═══════════════════════════════════════════════ */
+
+/* ── BLOQUES CARD (hero sidebar) ── */
+.bloques-card { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; min-width: 300px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+.bloques-header { background: var(--blue); color: var(--white); padding: 18px 24px; }
+.bloques-header h3 { font-family: 'Merriweather', serif; font-size: 0.95rem; font-weight: 700; margin-bottom: 2px; }
+.bloques-header p { font-size: 0.78rem; color: rgba(255,255,255,0.65); }
+.bloque { padding: 20px 24px; border-bottom: 1px solid var(--border); }
+.bloque:last-child { border-bottom: none; }
+.bloque-badge { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 9px; border-radius: 20px; margin-bottom: 8px; }
+.bloque-badge.b1 { background: var(--blue-light);   color: var(--blue); }
+.bloque-badge.b2 { background: var(--orange-light); color: var(--orange); }
+.bloque-name     { font-weight: 700; font-size: 1rem; color: var(--text); margin-bottom: 2px; }
+.bloque-levels   { font-size: 0.8rem; color: var(--muted); margin-bottom: 10px; }
+.bloque-duration { font-size: 0.83rem; color: var(--muted); margin-bottom: 12px; }
+.bloque-price-item { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; margin-bottom: 4px; }
+.bloque-price-label { color: var(--muted); }
+.bloque-price-val   { font-weight: 700; color: var(--text); }
+.bloque-price-val.highlight { color: var(--blue); font-size: 1rem; }
+
+/* ── RUTA DE NIVELES ── */
+.niveles { background: var(--bg); border-bottom: 1px solid var(--border); }
+.niveles-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+@media (max-width: 860px) { .niveles-layout { grid-template-columns: 1fr; gap: 40px; } }
+.ruta-niveles { display: flex; flex-direction: column; gap: 0; }
+.nivel-step { display: flex; gap: 20px; align-items: flex-start; }
+.nivel-line { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; }
+.nivel-circle { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; border: 2px solid var(--border); background: var(--white); }
+.nivel-circle.active { border-color: var(--blue); background: var(--blue-light); }
+.nivel-connector { width: 2px; height: 36px; background: var(--border); margin: 6px 0; }
+.nivel-content { padding-top: 8px; padding-bottom: 32px; flex: 1; }
+.nivel-tag { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 9px; border-radius: 20px; margin-bottom: 6px; }
+.nivel-tag.b1 { background: var(--blue-light);   color: var(--blue); }
+.nivel-tag.b2 { background: var(--orange-light); color: var(--orange); }
+.nivel-title { font-family: 'Merriweather', serif; font-weight: 700; font-size: 0.95rem; color: var(--text); margin-bottom: 6px; }
+.nivel-desc  { font-size: 0.83rem; color: var(--muted); line-height: 1.6; margin-bottom: 10px; }
+.nivel-tags-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.nivel-subtag { background: var(--bg); border: 1px solid var(--border); border-radius: 20px; font-size: 0.72rem; font-weight: 600; color: var(--muted); padding: 3px 9px; }
+.nivel-step:last-child .nivel-connector { display: none; }
+.nivel-step:last-child .nivel-content { padding-bottom: 0; }
+
+/* ── HABILIDADES ── */
+.habilidades-col h3 { font-family: 'Merriweather', serif; font-size: 1rem; color: var(--blue); margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid var(--border); }
+.habilidades-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.hab-card { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 18px 16px; text-align: center; transition: border-color 0.2s, box-shadow 0.2s; }
+.hab-card:hover { border-color: var(--orange); box-shadow: 0 3px 12px rgba(232,69,17,0.08); }
+.hab-icon { font-size: 1.6rem; margin-bottom: 8px; }
+.hab-name { font-weight: 700; font-size: 0.85rem; color: var(--blue); }
+
+/* ── BLOQUES Y PRECIOS ── */
+.precios { background: var(--white); border-bottom: 1px solid var(--border); }
+.precios-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 680px) { .precios-grid { grid-template-columns: 1fr; } }
+.precio-card { border: 2px solid var(--border); border-radius: 10px; overflow: hidden; transition: box-shadow 0.2s; }
+.precio-card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.09); }
+.precio-card.featured { border-color: var(--orange); }
+.precio-header { padding: 22px 26px; display: flex; justify-content: space-between; align-items: flex-start; }
+.precio-card:not(.featured) .precio-header { background: var(--blue-light); }
+.precio-card.featured .precio-header { background: var(--orange-light); }
+.precio-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 20px; margin-bottom: 8px; }
+.precio-card:not(.featured) .precio-tag { background: var(--blue); color: var(--white); }
+.precio-card.featured .precio-tag { background: var(--orange); color: var(--white); }
+.precio-name { font-family: 'Merriweather', serif; font-weight: 700; font-size: 1.15rem; color: var(--blue); line-height: 1.3; }
+.precio-card.featured .precio-name { color: var(--orange); }
+.precio-levels { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+.precio-body { padding: 24px 26px; }
+.precio-price-block { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+.precio-price-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 0.88rem; }
+.precio-price-row:last-child { margin-bottom: 0; }
+.precio-price-label { color: var(--muted); }
+.precio-price-val { font-weight: 700; color: var(--text); font-size: 1rem; }
+.precio-price-val.big { font-size: 1.2rem; color: var(--blue); }
+.precio-card.featured .precio-price-val.big { color: var(--orange); }
+.precio-perks { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+.precio-perks li { display: flex; align-items: flex-start; gap: 8px; font-size: 0.86rem; color: var(--muted); line-height: 1.45; }
+.precio-perks li::before { content: '✓'; color: var(--blue); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+.precio-card.featured .precio-perks li::before { color: var(--orange); }
+.precio-cta { display: block; text-align: center; margin-top: 22px; background: var(--blue); color: var(--white); font-weight: 700; font-size: 0.93rem; padding: 12px 20px; border-radius: 4px; text-decoration: none; transition: background 0.2s; }
+.precio-cta:hover { background: var(--blue-dark); }
+.precio-card.featured .precio-cta { background: var(--orange); }
+.precio-card.featured .precio-cta:hover { background: #c93a0e; }
+.ruta-completa-note { margin-top: 28px; background: var(--blue-light); border: 1px solid rgba(27,63,191,0.15); border-radius: 8px; padding: 20px 24px; display: flex; gap: 16px; align-items: flex-start; }
+.ruta-completa-note .note-icon { font-size: 1.5rem; flex-shrink: 0; }
+.ruta-completa-note p { font-size: 0.88rem; color: var(--blue); line-height: 1.65; }
+.ruta-completa-note p strong { display: block; font-weight: 700; margin-bottom: 3px; font-size: 0.92rem; }
+
+/* ── ANIMACIÓN ── */
+.hero-content  { animation: fadeUp 0.6s ease both; }
+.bloques-card  { animation: fadeUp 0.6s 0.15s ease both; }

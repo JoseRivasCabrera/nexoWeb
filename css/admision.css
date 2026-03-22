@@ -1,0 +1,61 @@
+/* ═══════════════════════════════════════════════
+   ADMISION.CSS – Estilos exclusivos de
+   admision.html
+   Instituto Nexo CR
+   ═══════════════════════════════════════════════ */
+
+/* ── HERO ADMISIÓN (layout 2 columnas con panel) ── */
+.hero {
+  padding: 8.125rem 6% 5rem;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 3.75rem; align-items: center;
+}
+@media (max-width: 768px) { .hero { grid-template-columns: 1fr; gap: 2.25rem; padding: 6.875rem 5% 3.75rem; } }
+.hero-eyebrow { margin-bottom: 1.25rem; }
+.hero h1 { font-size: clamp(1.9rem, 3.2vw, 2.8rem); font-weight: 700; margin-bottom: 1.25rem; }
+.hero-desc { margin-bottom: 2rem; max-width: 30rem; }
+
+/* ── HERO PANEL ── */
+.hero-panel { background: var(--bg); border: 1px solid var(--border); border-radius: 0.5rem; padding: 2.25rem 1.875rem; }
+.hero-panel h3 { font-family: 'Merriweather', serif; font-size: 1rem; color: var(--blue); margin-bottom: 1.25rem; padding-bottom: 0.75rem; border-bottom: 2px solid var(--border); }
+.check-list { list-style: none; display: flex; flex-direction: column; gap: 0.875rem; }
+.check-list li { display: flex; align-items: flex-start; gap: 0.625rem; font-size: 0.95rem; color: var(--text); }
+.check-list li::before { content: '✓'; background: var(--orange); color: var(--white); font-weight: 700; font-size: 0.75rem; min-width: 1.25rem; height: 1.25rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+/* ── UNIVERSIDADES ── */
+.unis { background: var(--white); border-bottom: 1px solid var(--border); }
+.unis-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 22rem)); gap: 1rem; justify-content: center; }
+@media (min-width: 481px) and (max-width: 860px) {
+  .unis-grid { grid-template-columns: 1fr 1fr; }
+  .unis-grid > .uni-card:first-child { grid-column: 1 / -1; }
+}
+.uni-card { border: 1px solid var(--border); border-radius: 0.375rem; padding: 1.75rem 1rem; text-align: center; background: var(--bg); transition: border-color 0.2s, box-shadow 0.2s; }
+.uni-card:hover { border-color: var(--blue); box-shadow: 0 2px 12px rgba(27,63,191,0.1); }
+.uni-icon { font-size: 2rem; margin-bottom: 0.625rem; }
+.uni-name { font-weight: 700; font-size: 1rem; color: var(--blue); margin-bottom: 0.25rem; }
+.uni-fullname { font-size: 0.8rem; color: var(--text); font-weight: 600; margin-bottom: 0.25rem; }
+.uni-exam { font-size: 0.78rem; color: var(--muted); }
+
+/* ── MATERIAS (estilo con puntos) ── */
+.materias { background: var(--white); border-bottom: 1px solid var(--border); }
+.materias-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.625rem; }
+.mat-row { display: flex; align-items: center; gap: 0.625rem; padding: 0.75rem 1rem; border: 1px solid var(--border); border-radius: 0.25rem; background: var(--bg); font-size: 0.9rem; color: var(--text); font-weight: 500; transition: border-color 0.2s; }
+.mat-row:hover { border-color: var(--blue); }
+.mat-dot { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--orange); flex-shrink: 0; }
+
+/* ── PROCESO ADMISIÓN (mismo estilo que home) ── */
+.proceso { background: var(--bg); border-bottom: 1px solid var(--border); }
+.steps-row { position: relative; list-style: none; padding-left: 0; }
+.steps-row > li { list-style: none; }
+.steps-row::before { content: ''; position: absolute; top: 1.75rem; left: 10%; right: 10%; height: 2px; background: var(--border); z-index: 0; }
+@media (max-width: 768px) { .steps-row::before { display: none; } }
+@media (min-width: 769px) and (max-width: 860px) { .steps-row { grid-template-columns: 1fr 1fr; gap: 12px; } }
+.step { background: var(--white); border: 1px solid var(--border); border-radius: 0.5rem; padding: 1.875rem 1.375rem; text-align: center; position: relative; z-index: 1; margin: 0 0.375rem; transition: box-shadow 0.2s; }
+.step:hover { box-shadow: 0 4px 18px rgba(0,0,0,0.07); }
+.step-circle { width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--blue); color: var(--white); font-family: 'Merriweather', serif; font-weight: 900; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; }
+.step-title { font-weight: 700; font-size: 0.95rem; color: var(--blue); margin-bottom: 0.375rem; }
+.step-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+
+/* ── CTA SIMPLE (admisión) ── */
+.cta-section h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); margin-bottom: 0.75rem; }
+.cta-section p { font-size: 1rem; margin-bottom: 2.25rem; }
+

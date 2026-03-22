@@ -1,0 +1,76 @@
+/* ═══════════════════════════════════════════════
+   NOSOTROS.CSS – Estilos exclusivos de
+   nosotros.html
+   Instituto Nexo CR
+   ═══════════════════════════════════════════════ */
+
+/* ── HERO NOSOTROS (centrado, sin grid) ── */
+.hero-inner { display: block; max-width: 680px; }
+.hero h1 { font-size: clamp(2rem, 3.5vw, 3rem); margin-bottom: 20px; }
+.hero-desc { font-size: 1.1rem; max-width: 600px; margin-bottom: 0; }
+
+/* ── HISTORIA ── */
+.historia { background: var(--white); border-bottom: 1px solid var(--border); }
+.historia-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+@media (max-width: 768px) { .historia-layout { grid-template-columns: 1fr; gap: 36px; } }
+.historia-text p { font-size: 1rem; color: var(--muted); line-height: 1.85; margin-bottom: 18px; }
+.historia-text p:last-child { margin-bottom: 0; }
+.historia-quote { border-left: 4px solid var(--orange); padding: 20px 24px; background: var(--orange-light); border-radius: 0 8px 8px 0; margin: 28px 0; }
+.historia-quote p { font-family: 'Merriweather', serif; font-size: 1.05rem; color: var(--text); line-height: 1.7; font-style: italic; margin: 0; }
+.historia-visual { display: flex; flex-direction: column; gap: 16px; }
+.hito { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; display: flex; gap: 16px; align-items: flex-start; border-left: 4px solid var(--blue); transition: box-shadow 0.2s; }
+.hito:hover { box-shadow: 0 4px 16px rgba(27,63,191,0.08); }
+.hito-year { font-family: 'Merriweather', serif; font-weight: 900; font-size: 1.1rem; color: var(--blue); min-width: 64px; max-width: 64px; line-height: 1.2; padding-top: 2px; white-space: nowrap; flex-shrink: 0; }
+.hito-title { font-weight: 700; font-size: 0.9rem; color: var(--text); margin-bottom: 3px; }
+.hito-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+
+/* ── MISIÓN Y VISIÓN ── */
+.mision { background: var(--bg); border-bottom: 1px solid var(--border); }
+.mv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 680px) { .mv-grid { grid-template-columns: 1fr; } }
+.mv-card { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 36px 32px; position: relative; overflow: hidden; }
+.mv-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+.mv-card.mision-card::before { background: var(--blue); }
+.mv-card.vision-card::before { background: var(--orange); }
+.mv-icon  { font-size: 2.2rem; margin-bottom: 16px; }
+.mv-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
+.mv-card.mision-card .mv-label { color: var(--blue); }
+.mv-card.vision-card .mv-label { color: var(--orange); }
+.mv-title { font-family: 'Merriweather', serif; font-size: 1.1rem; font-weight: 700; color: var(--text); margin-bottom: 14px; line-height: 1.4; }
+.mv-text  { font-size: 0.92rem; color: var(--muted); line-height: 1.8; }
+
+/* ── VALORES ── */
+.valores { background: var(--white); border-bottom: 1px solid var(--border); }
+.valores-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
+.valor-card { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 28px 22px; text-align: center; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; }
+.valor-card:hover { border-color: var(--orange); box-shadow: 0 4px 18px rgba(232,69,17,0.09); transform: translateY(-2px); }
+.valor-icon { width: 56px; height: 56px; border-radius: 50%; background: var(--orange-light); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin: 0 auto 16px; }
+.valor-title { font-family: 'Merriweather', serif; font-weight: 700; font-size: 0.95rem; color: var(--blue); margin-bottom: 8px; }
+.valor-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.65; }
+
+/* ── EQUIPO ── */
+.equipo { background: var(--bg); border-bottom: 1px solid var(--border); }
+.equipo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 22px; }
+.miembro-card { background: var(--white); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; text-align: center; transition: box-shadow 0.2s, transform 0.2s; }
+.miembro-card:hover { box-shadow: 0 6px 22px rgba(0,0,0,0.09); transform: translateY(-2px); }
+.miembro-foto { width: 100%; height: 180px; background: var(--blue-light); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.miembro-foto img { width: 100%; height: 100%; object-fit: cover; }
+.miembro-foto-placeholder { font-size: 3.5rem; color: var(--blue); opacity: 0.3; }
+.miembro-info { padding: 20px 18px; }
+.miembro-nombre { font-family: 'Merriweather', serif; font-weight: 700; font-size: 0.95rem; color: var(--text); margin-bottom: 4px; }
+.miembro-rol { font-size: 0.8rem; font-weight: 700; color: var(--orange); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+.miembro-area { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+.equipo-note { margin-top: 32px; text-align: center; background: var(--blue-light); border: 1px solid rgba(27,63,191,0.15); border-radius: 8px; padding: 20px 24px; font-size: 0.88rem; color: var(--blue); }
+.equipo-note strong { font-weight: 700; }
+
+/* ── POR QUÉ NOSOTROS ── */
+.por-que { background: var(--white); border-bottom: 1px solid var(--border); }
+.porq-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.porq-card { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 28px 24px; display: flex; gap: 18px; align-items: flex-start; transition: border-color 0.2s, box-shadow 0.2s; }
+.porq-card:hover { border-color: var(--blue); box-shadow: 0 4px 16px rgba(27,63,191,0.08); }
+.porq-icon { width: 44px; height: 44px; border-radius: 8px; background: var(--blue-light); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+.porq-title { font-weight: 700; font-size: 0.93rem; color: var(--blue); margin-bottom: 6px; }
+.porq-desc  { font-size: 0.84rem; color: var(--muted); line-height: 1.65; }
+
+/* ── ANIMACIÓN ── */
+.hero-inner { animation: fadeUp 0.6s ease both; }

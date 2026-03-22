@@ -1,0 +1,27 @@
+/* ═══════════════════════════════════════════════
+   TERCER-CICLO.CSS – Estilos exclusivos de
+   tercer-ciclo.html
+   Instituto Nexo CR
+   ═══════════════════════════════════════════════ */
+
+/* ── PLANES CARD (mismo que bachillerato) ── */
+.planes-card { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; min-width: 300px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+.planes-header { background: var(--blue); color: var(--white); padding: 18px 24px; }
+.planes-header h3 { font-family: 'Merriweather', serif; font-size: 0.95rem; font-weight: 700; margin-bottom: 2px; }
+.planes-header p { font-size: 0.78rem; color: rgba(255,255,255,0.65); }
+.plan { padding: 20px 24px; border-bottom: 1px solid var(--border); }
+.plan:last-child { border-bottom: none; }
+.plan-badge { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 9px; border-radius: 20px; margin-bottom: 8px; }
+.plan-badge.basico    { background: var(--blue-light);   color: var(--blue); }
+.plan-badge.intensivo { background: var(--orange-light); color: var(--orange); }
+.plan-name { font-weight: 700; font-size: 1rem; color: var(--text); margin-bottom: 4px; }
+.plan-duration { font-size: 0.83rem; color: var(--muted); margin-bottom: 12px; }
+.plan-price-item { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; margin-bottom: 4px; }
+.plan-price-label { color: var(--muted); }
+.plan-price-val { font-weight: 700; color: var(--text); }
+.plan-price-val.highlight { color: var(--blue); font-size: 1rem; }
+.plan-mep { display: flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 0.78rem; color: var(--muted); background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 6px 10px; }
+
+/* ── ANIMACIÓN ── */
+.hero-content { animation: fadeUp 0.6s ease both; }
+.planes-card  { animation: fadeUp 0.6s 0.15s ease both; }
