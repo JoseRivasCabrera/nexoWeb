@@ -6,6 +6,15 @@
   <title>Bachillerato por Madurez | Instituto Nexo CR</title>
 
 
+  <!-- ── GOOGLE ANALYTICS ── -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8KYQTLHE0B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-8KYQTLHE0B');
+  </script>
+
   <!-- ── FONTS ── -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -22,16 +31,43 @@
 <body>
 
 <!-- NAV -->
-<nav>
-  <a href="../index.html" class="nav-logo"><img src="../assets/logos/logo_nexo.svg" alt="Logo Instituto Nexo CR" class="nav-logo-img"/></a>
-  <div class="nav-links">
-    <a href="../index.html" class="nav-back">← Volver al inicio</a>
-    <a href="#modalidades">Modalidades</a>
-    <a href="#requisitos">Requisitos</a>
-    <a href="#faq">FAQ</a>
-    <a href="https://wa.me/50688888888?text=Hola,%20quiero%20información%20del%20Bachillerato%20por%20Madurez" class="nav-cta">Inscribirme</a>
+<header>
+  <nav aria-label="Navegación principal de Instituto Nexo CR">
+    <a href="../index.html" class="nav-logo" aria-label="Instituto Nexo CR – Inicio">
+      <img src="../assets/logos/logo_nexo.svg" alt="Logo Instituto Nexo CR" class="nav-logo-img" width="144" height="36"/>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html" class="nav-back">← Inicio</a>
+      <a href="#modalidades">El programa</a>
+      <a href="#requisitos">Requisitos</a>
+      <a href="#fechas">Fechas 2026</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20del%20Bachillerato%20por%20Madurez" class="nav-cta">Inscribirme</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navDrawer">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- OVERLAY -->
+<div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
+
+<!-- DRAWER -->
+<div class="nav-drawer" id="navDrawer" role="dialog" aria-label="Menú de navegación móvil" aria-modal="true">
+  <div class="drawer-header">
+    <img src="../assets/logos/logo_nexo.svg" alt="Logo Instituto Nexo CR" width="120" height="30" loading="lazy" decoding="async"/>
+    <button class="drawer-close" id="drawerClose" aria-label="Cerrar menú de navegación">✕</button>
   </div>
-</nav>
+  <nav class="drawer-links" aria-label="Menú móvil">
+    <a href="../index.html">← Volver al inicio</a>
+    <a href="#modalidades">El programa</a>
+    <a href="#requisitos">Requisitos</a>
+    <a href="#fechas">Fechas 2026</a>
+    <a href="#faq">Preguntas frecuentes</a>
+    <a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20del%20Bachillerato%20por%20Madurez" class="drawer-cta">Inscribirme por WhatsApp</a>
+  </nav>
+</div>
 
 <!-- BREADCRUMB -->
 <div class="breadcrumb">
@@ -58,51 +94,29 @@
         <div class="pill">🤝 Apoyo docente continuo</div>
       </div>
       <div class="hero-btns">
-        <a href="https://wa.me/50688888888?text=Hola,%20quiero%20información%20del%20Bachillerato%20por%20Madurez" class="btn-primary">
+        <a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20del%20Bachillerato%20por%20Madurez" class="btn-primary">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.828L.057 23.855a.5.5 0 0 0 .609.61l6.214-1.49A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.807 9.807 0 0 1-5.012-1.375l-.36-.214-3.728.894.924-3.641-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
           Quiero inscribirme
         </a>
-        <a href="#modalidades" class="btn-outline">Ver modalidades y precios ↓</a>
+        <a href="#modalidades" class="btn-outline">Ver el programa ↓</a>
       </div>
     </div>
 
     <!-- Planes card -->
     <div class="planes-card">
       <div class="planes-header">
-        <h3>Elige tu modalidad</h3>
-        <p>Ambas incluyen el mismo contenido completo</p>
+        <h3>Bachillerato por Madurez</h3>
+        <p>Segunda Convocatoria 2026</p>
       </div>
       <div class="plan">
-        <div class="plan-badge basico">Básica</div>
-        <div class="plan-name">Plan Básico</div>
-        <div class="plan-duration">⏱️ Duración: 6 meses</div>
-        <div class="plan-price-row">
-          <div class="plan-price-item">
-            <span class="plan-price-label">Matrícula</span>
-            <span class="plan-price-val">₡14.000</span>
-          </div>
-          <div class="plan-price-item">
-            <span class="plan-price-label">Mensualidad</span>
-            <span class="plan-price-val highlight">₡12.500 / mes</span>
-          </div>
-        </div>
+        <div class="plan-badge intensivo">Inscripciones abiertas</div>
+        <div class="plan-name">Inicio: 18 de mayo 2026</div>
+        <div class="plan-duration">💻 100% en línea · A tu ritmo</div>
         <div class="plan-mep">🏛️ Prepara para examen oficial MEP</div>
       </div>
-      <div class="plan">
-        <div class="plan-badge intensivo">Intensivo</div>
-        <div class="plan-name">Plan Intensivo</div>
-        <div class="plan-duration">⚡ Duración: 3 meses</div>
-        <div class="plan-price-row">
-          <div class="plan-price-item">
-            <span class="plan-price-label">Matrícula</span>
-            <span class="plan-price-val">₡14.000</span>
-          </div>
-          <div class="plan-price-item">
-            <span class="plan-price-label">Mensualidad</span>
-            <span class="plan-price-val highlight">₡12.500 / mes</span>
-          </div>
-        </div>
-        <div class="plan-mep">🏛️ Prepara para examen oficial MEP</div>
+      <div class="planes-convocatoria">
+        <span>📌</span>
+        <span>Matrícula MEP: <strong>15–21 jun</strong> · Pruebas: <strong>30 ago · 5 y 6 sep 2026</strong></span>
       </div>
     </div>
   </div>
@@ -110,11 +124,59 @@
 
 <!-- STATS -->
 <div class="stats">
-  <div><div class="stat-num">2</div><div class="stat-label">Modalidades disponibles</div></div>
+  <div><div class="stat-num">18 <span style="font-size:1rem;">may</span></div><div class="stat-label">Inicio de clases</div></div>
   <div><div class="stat-num">6<span>+</span></div><div class="stat-label">Materias cubiertas</div></div>
   <div><div class="stat-num">100<span>%</span></div><div class="stat-label">En línea y flexible</div></div>
   <div><div class="stat-num">MEP</div><div class="stat-label">Título oficial avalado</div></div>
 </div>
+
+<!-- FECHAS IMPORTANTES – SEGUNDA CONVOCATORIA 2026 -->
+<section class="fechas-clave" id="fechas">
+  <div class="section-header">
+    <div class="section-eyebrow">Segunda Convocatoria 2026</div>
+    <h2 class="section-title">Fechas clave del examen MEP</h2>
+    <p class="section-desc">Organizá tu preparación con estas fechas oficiales. El programa inicia el <strong>18 de mayo</strong> con tiempo exacto para llegar preparado al examen.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="fechas-grid">
+
+    <div class="fecha-card fc-inicio">
+      <div class="fc-top">
+        <span class="fc-icon">📅</span>
+        <span class="fc-label">Inicio de clases</span>
+      </div>
+      <div class="fc-date">18 de mayo</div>
+      <div class="fc-year">2026 · Academia Nexo</div>
+      <p class="fc-desc">Arrancá tu preparación con nosotros. Tiempo ideal para completar el programa antes del examen oficial del MEP.</p>
+    </div>
+
+    <div class="fecha-card fc-matricula">
+      <div class="fc-top">
+        <span class="fc-icon">📝</span>
+        <span class="fc-label">Matrícula de exámenes MEP</span>
+      </div>
+      <div class="fc-date">15 – 21 de junio</div>
+      <div class="fc-year">2026 · MEP oficial</div>
+      <p class="fc-desc">Período oficial para inscribirte al examen de Bachillerato por Madurez ante el Ministerio de Educación Pública de Costa Rica.</p>
+    </div>
+
+    <div class="fecha-card fc-pruebas">
+      <div class="fc-top">
+        <span class="fc-icon">🏛️</span>
+        <span class="fc-label">Aplicación de pruebas MEP</span>
+      </div>
+      <div class="fc-date">30 ago · 5 y 6 sep</div>
+      <div class="fc-year">2026 · MEP oficial</div>
+      <p class="fc-desc">Fechas en que se aplican las pruebas oficiales de Bachillerato por Madurez del MEP en todo el país.</p>
+    </div>
+
+  </div>
+  <div class="fechas-nota">
+    <span>⚡</span>
+    <p>El programa inicia el <strong>18 de mayo</strong> y llegás preparado justo a tiempo para las pruebas de agosto–septiembre.</p>
+    <a href="https://wa.me/50660538556?text=Hola,%20quiero%20inscribirme%20para%20la%20Segunda%20Convocatoria%202026%20del%20Bachillerato%20por%20Madurez" class="btn-primary">Inscribirme para esta convocatoria</a>
+  </div>
+</section>
 
 <!-- PARA QUIÉN -->
 <section class="para-quien">
@@ -209,81 +271,34 @@
   </div>
 </section>
 
-<!-- MODALIDADES Y PRECIOS -->
+<!-- EL PROGRAMA -->
 <section class="modalidades" id="modalidades">
   <div class="section-header">
-    <div class="section-eyebrow">Modalidades y precios</div>
-    <h2 class="section-title">Elige el ritmo que mejor se adapta a tu vida</h2>
-    <p class="section-desc">Ambas modalidades incluyen exactamente el mismo contenido completo. La diferencia está en el tiempo y la intensidad de estudio.</p>
+    <div class="section-eyebrow">El programa</div>
+    <h2 class="section-title">Todo lo que necesitás para aprobar el MEP</h2>
+    <p class="section-desc">Un solo grupo, un solo objetivo: que llegués preparado al examen oficial. Consultá disponibilidad y condiciones por WhatsApp.</p>
     <div class="divider"></div>
   </div>
-  <div class="modal-grid">
-
-    <div class="modal-card">
-      <div class="modal-header">
-        <div>
-          <div class="modal-tag">Plan Básico</div>
-          <div class="modal-name">6 Meses</div>
-          <div class="modal-duration">Ritmo tranquilo y sostenido</div>
-        </div>
-        <span style="font-size:2rem;">📚</span>
-      </div>
-      <div class="modal-body">
-        <div class="modal-price-block">
-          <div class="modal-price-row">
-            <span class="modal-price-label">Matrícula (única vez)</span>
-            <span class="modal-price-val">₡14.000</span>
-          </div>
-          <div class="modal-price-row">
-            <span class="modal-price-label">Mensualidad</span>
-            <span class="modal-price-val big">₡12.500 / mes</span>
-          </div>
-          <div class="modal-price-row">
-            <span class="modal-price-label" style="font-size:0.8rem; color:var(--muted);">Total estimado (6 meses)</span>
-            <span class="modal-price-val" style="font-size:0.88rem; color:var(--muted);">₡89.000</span>
-          </div>
-        </div>
-        <ul class="modal-perks">
-          <li>Ideal si trabajas o tienes otras responsabilidades</li>
-          <li>Avance progresivo y menos presión semanal</li>
-          <li>Tiempo suficiente para reforzar temas complejos</li>
-          <li>Mismo contenido completo que el plan intensivo</li>
-        </ul>
-        <a href="https://wa.me/50688888888?text=Hola,%20quiero%20inscribirme%20al%20Plan%20Básico%20de%20Bachillerato%20por%20Madurez" class="modal-cta">Inscribirme en Plan Básico</a>
-      </div>
-    </div>
+  <div class="modal-grid" style="max-width:560px;">
 
     <div class="modal-card featured">
       <div class="modal-header">
         <div>
-          <div class="modal-tag">Plan Intensivo</div>
-          <div class="modal-name">3 Meses</div>
-          <div class="modal-duration">Máxima velocidad, mismo resultado</div>
+          <div class="modal-tag">2ª Convocatoria 2026</div>
+          <div class="modal-name">Inicio 18 de mayo</div>
+          <div class="modal-duration">💻 100% en línea · A tu ritmo</div>
         </div>
-        <span style="font-size:2rem;">⚡</span>
+        <span style="font-size:2rem;">🎓</span>
       </div>
       <div class="modal-body">
-        <div class="modal-price-block">
-          <div class="modal-price-row">
-            <span class="modal-price-label">Matrícula (única vez)</span>
-            <span class="modal-price-val">₡14.000</span>
-          </div>
-          <div class="modal-price-row">
-            <span class="modal-price-label">Mensualidad</span>
-            <span class="modal-price-val big">₡12.500 / mes</span>
-          </div>
-          <div class="modal-price-row">
-            <span class="modal-price-label" style="font-size:0.8rem; color:var(--muted);">Total estimado (3 meses)</span>
-            <span class="modal-price-val" style="font-size:0.88rem; color:var(--muted);">₡51.500</span>
-          </div>
-        </div>
         <ul class="modal-perks">
-          <li>Termina en la mitad del tiempo</li>
-          <li>Mayor carga semanal, resultados más rápidos</li>
-          <li>Ideal si tu examen MEP está próximo</li>
-          <li>Mismo contenido completo que el plan básico</li>
+          <li>Clases grabadas por materia con acceso ilimitado</li>
+          <li>Simulacros con formato oficial del MEP</li>
+          <li>Asesoría con docentes especializados</li>
+          <li>Material descargable y seguimiento personalizado</li>
+          <li>Orientación paso a paso para inscribirte al examen MEP</li>
         </ul>
-        <a href="https://wa.me/50688888888?text=Hola,%20quiero%20inscribirme%20al%20Plan%20Intensivo%20de%20Bachillerato%20por%20Madurez" class="modal-cta">Inscribirme en Plan Intensivo</a>
+        <a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20del%20Bachillerato%20por%20Madurez%20para%20la%20Segunda%20Convocatoria%202026" class="modal-cta">Consultar por WhatsApp</a>
       </div>
     </div>
 
@@ -295,7 +310,7 @@
   <div class="section-header">
     <div class="section-eyebrow">Requisitos y ruta educativa</div>
     <h2 class="section-title">¿Qué necesito para inscribirme?</h2>
-    <p class="section-desc">El proceso de ingreso es simple y sin trámites complicados. Sin límite de edad ni documentos requeridos.</p>
+    <p class="section-desc">El proceso de ingreso es simple y sin trámites complicados. Debés tener 18 años o más para presentar el examen del MEP.</p>
     <div class="divider"></div>
   </div>
   <div class="req-layout">
@@ -311,7 +326,7 @@
           </div>
           <div class="req-item">
             <div class="req-dot"></div>
-            <div class="req-text"><strong>Sin límite de edad</strong> — El programa está abierto para cualquier persona, sin importar cuántos años tengas.</div>
+            <div class="req-text"><strong>18 años o más</strong> — El MEP exige tener al menos 18 años para poder presentar el examen de Bachillerato por Madurez.</div>
           </div>
           <div class="req-item">
             <div class="req-dot"></div>
@@ -385,17 +400,17 @@
     <div class="step">
       <div class="step-circle">01</div>
       <div class="step-title">Contáctanos por WhatsApp</div>
-      <div class="step-desc">Escríbenos, cuéntanos tu situación y te orientamos sobre la modalidad más adecuada para vos.</div>
+      <div class="step-desc">Escríbenos por WhatsApp, cuéntanos tu situación y te damos toda la información del programa.</div>
     </div>
     <div class="step">
       <div class="step-circle">02</div>
-      <div class="step-title">Elige tu modalidad</div>
-      <div class="step-desc">Selecciona entre el Plan Básico (6 meses) o el Plan Intensivo (3 meses) según tu disponibilidad y meta.</div>
+      <div class="step-title">Confirmá tu inscripción</div>
+      <div class="step-desc">Te enviamos los detalles del programa y confirmamos tu cupo para el grupo que inicia el 18 de mayo.</div>
     </div>
     <div class="step">
       <div class="step-circle">03</div>
       <div class="step-title">Realiza tu pago</div>
-      <div class="step-desc">Paga la matrícula de ₡14.000 y la primera mensualidad de ₡12.500 de forma segura y en línea.</div>
+      <div class="step-desc">Completá tu pago de matrícula y primera mensualidad de forma segura. Te indicamos los detalles por WhatsApp.</div>
     </div>
     <div class="step">
       <div class="step-circle">04</div>
@@ -422,12 +437,8 @@
       <p>Para inscribirte al curso de preparación en Nexo no necesitas ningún documento. Sin embargo, para poder presentar el examen oficial del MEP sí es necesario tener el Tercer Ciclo aprobado. Si aún no lo tienes, te ofrecemos también el programa de Tercer Ciclo.</p>
     </details>
     <details>
-      <summary>¿Cuál es la diferencia entre el Plan Básico y el Intensivo?</summary>
-      <p>Ambos planes cubren exactamente el mismo contenido completo. La diferencia está en el tiempo: el Plan Básico se desarrolla en 6 meses con un ritmo más tranquilo, mientras que el Plan Intensivo comprime la preparación en 3 meses con mayor carga semanal. El precio de la mensualidad es igual en ambos.</p>
-    </details>
-    <details>
       <summary>¿Cuánto tiempo debo dedicar al estudio cada semana?</summary>
-      <p>Depende de la modalidad que elijas. En el Plan Básico se recomienda dedicar entre 8 y 12 horas semanales. En el Plan Intensivo, entre 15 y 20 horas semanales. No hay horarios fijos: tú organizas tu tiempo de estudio según tu disponibilidad.</p>
+      <p>Se recomienda dedicar entre 8 y 15 horas semanales según tu disponibilidad. No hay horarios fijos: vos organizás tu tiempo de estudio y avanzás a tu ritmo con acceso ilimitado al material.</p>
     </details>
     <details>
       <summary>¿Puedo estudiar desde el celular?</summary>
@@ -442,8 +453,8 @@
       <p>No. El examen del MEP se inscribe directamente ante el Ministerio de Educación Pública. Sin embargo, en Nexo te orientamos paso a paso sobre cómo realizar ese proceso para que no tengas dudas al momento de inscribirte a tu examen oficial.</p>
     </details>
     <details>
-      <summary>¿Puedo cambiar de modalidad una vez inscrito?</summary>
-      <p>Sí. Si en algún momento necesitas cambiar de plan (por ejemplo, del intensivo al básico o viceversa), puedes comunicarte con el equipo de Nexo por WhatsApp y te orientamos sobre las opciones disponibles para hacer el ajuste.</p>
+      <summary>¿Cuándo es el próximo grupo y cómo me inscribo?</summary>
+      <p>El próximo grupo inicia el <strong>18 de mayo de 2026</strong>, correspondiente a la Segunda Convocatoria del MEP. Para inscribirte, simplemente escribinos por WhatsApp y te orientamos en todo el proceso de forma rápida y sencilla.</p>
     </details>
   </div>
 </section>
@@ -454,7 +465,7 @@
   <h2>Todo empieza con una <span>decisión</span></h2>
   <p>Tu bachillerato está más cerca de lo que crees. Da el primer paso hoy y nosotros te acompañamos hasta lograrlo.</p>
   <div class="cta-btns">
-    <a href="https://wa.me/50688888888?text=Hola,%20quiero%20inscribirme%20al%20Bachillerato%20por%20Madurez%20en%20NEXO" class="btn-wa-lg">
+    <a href="https://wa.me/50660538556?text=Hola,%20quiero%20inscribirme%20al%20Bachillerato%20por%20Madurez%20en%20NEXO" class="btn-wa-lg">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.828L.057 23.855a.5.5 0 0 0 .609.61l6.214-1.49A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.807 9.807 0 0 1-5.012-1.375l-.36-.214-3.728.894.924-3.641-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
       Inscribirme por WhatsApp
     </a>
@@ -468,19 +479,26 @@
     <div>
       <div class="footer-brand">NEX<span>O</span></div>
       <p class="footer-tagline">Instituto educativo en línea comprometido con tu crecimiento académico y personal en Costa Rica.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/InstitutoNexoCR" target="_blank" rel="noopener" aria-label="Facebook de Instituto Nexo CR" class="social-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/instituto_nexocr/" target="_blank" rel="noopener" aria-label="Instagram de Instituto Nexo CR" class="social-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+      </div>
     </div>
     <div class="footer-col">
       <h4>Programas</h4>
       <a href="bachillerato.html">Bachillerato por Madurez</a>
       <a href="tercerciclo.html">Tercer Ciclo</a>
       <a href="admision.html">Admisión Universitaria</a>
-      <a href="ingles.html">Inglés</a>
     </div>
     <div class="footer-col">
       <h4>Institución</h4>
       <a href="../index.html#nosotros">Quiénes somos</a>
       <a href="../index.html#proceso">¿Cómo funciona?</a>
-      <a href="https://wa.me/50688888888">Contáctanos</a>
+      <a href="https://wa.me/50660538556">Contáctanos</a>
     </div>
   </div>
   <div class="footer-bottom">
@@ -490,9 +508,11 @@
 </footer>
 
 <!-- FLOAT WA -->
-<a href="https://wa.me/50688888888?text=Hola,%20quiero%20información%20del%20Bachillerato%20por%20Madurez" class="wa-float">
+<a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20del%20Bachillerato%20por%20Madurez" class="wa-float">
   <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.828L.057 23.855a.5.5 0 0 0 .609.61l6.214-1.49A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.807 9.807 0 0 1-5.012-1.375l-.36-.214-3.728.894.924-3.641-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
 </a>
 
+
+<script src="../js/nav.js" defer></script>
 </body>
 </html>

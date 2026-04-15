@@ -1,19 +1,42 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CR">
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Tercer Ciclo | Instituto Nexo CR</title>
-
+  <title>Tercer Ciclo EGB Abierta | Instituto Nexo CR</title>
+  <meta name="description" content="Completá tu Tercer Ciclo de la Educación General Básica de forma oficial con el MEP. 7°, 8° y 9° en línea, 6 materias, 2 convocatorias al año. Instituto Nexo CR, Costa Rica."/>
+  <meta name="robots" content="index, follow"/>
+  <meta name="author" content="Instituto Nexo CR"/>
+  <link rel="canonical" href="https://www.academianexocr.com/pages/tercer-ciclo.html"/>
+
+  <!-- ── OPEN GRAPH ── -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.academianexocr.com/pages/tercer-ciclo.html"/>
+  <meta property="og:title" content="Tercer Ciclo EGB Abierta | Instituto Nexo CR"/>
+  <meta property="og:description" content="Completá tu Tercer Ciclo de forma oficial con el MEP. 7°, 8° y 9° en línea con 6 materias y 2 convocatorias al año."/>
+  <meta property="og:image" content="https://www.academianexocr.com/assets/images/og/og_nexo_academia.png"/>
+  <meta property="og:locale" content="es_CR"/>
+  <meta property="og:site_name" content="Instituto Nexo CR"/>
+
+  <!-- ── GOOGLE ANALYTICS ── -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8KYQTLHE0B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-8KYQTLHE0B');
+  </script>
 
   <!-- ── FONTS ── -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+3:wght@400;500;600;700&display=swap"/>
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
   <!-- ── FAVICON ── -->
   <link rel="icon" type="image/svg+xml" href="../assets/images/icons/favicon/favicon.svg"/>
   <link rel="apple-touch-icon" href="../assets/images/icons/favicon/apple-touch-icon.png"/>
+
   <!-- ── STYLES ── -->
   <link rel="stylesheet" href="../css/base.css"/>
   <link rel="stylesheet" href="../css/components.css"/>
@@ -22,16 +45,43 @@
 <body>
 
 <!-- NAV -->
-<nav>
-  <a href="../index.html" class="nav-logo"><img src="../assets/logos/logo_nexo.svg" alt="Logo Instituto Nexo CR" class="nav-logo-img"/></a>
-  <div class="nav-links">
-    <a href="../index.html">← Volver al inicio</a>
-    <a href="#modalidades">Modalidades</a>
-    <a href="#requisitos">Requisitos</a>
-    <a href="#faq">FAQ</a>
-    <a href="https://wa.me/50688888888?text=Hola,%20quiero%20información%20del%20programa%20de%20Tercer%20Ciclo" class="nav-cta">Inscribirme</a>
+<header>
+  <nav aria-label="Navegación principal de Instituto Nexo CR">
+    <a href="../index.html" class="nav-logo" aria-label="Instituto Nexo CR – Inicio">
+      <img src="../assets/logos/logo_nexo.svg" alt="Logo Instituto Nexo CR" class="nav-logo-img" width="144" height="36"/>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html" class="nav-back">← Inicio</a>
+      <a href="#estructura">El programa</a>
+      <a href="#convocatorias">Convocatorias</a>
+      <a href="#requisitos">Requisitos</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20del%20Tercer%20Ciclo" class="nav-cta">Inscribirme</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navDrawer">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- OVERLAY -->
+<div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
+
+<!-- DRAWER -->
+<div class="nav-drawer" id="navDrawer" role="dialog" aria-label="Menú de navegación móvil" aria-modal="true">
+  <div class="drawer-header">
+    <img src="../assets/logos/logo_nexo.svg" alt="Logo Instituto Nexo CR" width="120" height="30" loading="lazy" decoding="async"/>
+    <button class="drawer-close" id="drawerClose" aria-label="Cerrar menú de navegación">✕</button>
   </div>
-</nav>
+  <nav class="drawer-links" aria-label="Menú móvil">
+    <a href="../index.html">← Volver al inicio</a>
+    <a href="#estructura">El programa</a>
+    <a href="#convocatorias">Convocatorias</a>
+    <a href="#requisitos">Requisitos</a>
+    <a href="#faq">Preguntas frecuentes</a>
+    <a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20del%20Tercer%20Ciclo" class="drawer-cta">Inscribirme por WhatsApp</a>
+  </nav>
+</div>
 
 <!-- BREADCRUMB -->
 <div class="breadcrumb">
@@ -49,43 +99,54 @@
   <div class="hero-inner">
     <div class="hero-content">
       <div class="hero-eyebrow">Programa oficial · MEP Costa Rica</div>
-      <h1>Completa tu educación básica y <em>abre la puerta</em> al bachillerato</h1>
-      <p class="hero-desc">El Tercer Ciclo es el paso fundamental entre la primaria y el bachillerato. En Instituto Nexo CR te acompañamos a completarlo de forma oficial, flexible y desde cualquier lugar de Costa Rica, para que puedas continuar avanzando sin límites.</p>
+      <h1>Completá tu educación básica y <em>abrí la puerta</em> al bachillerato</h1>
+      <p class="hero-desc">El Tercer Ciclo de la Educación General Básica Abierta es el paso fundamental entre la primaria y el bachillerato. En Instituto Nexo CR te acompañamos a completarlo de forma oficial, flexible y desde cualquier lugar de Costa Rica.</p>
       <div class="hero-pills">
         <div class="pill">📋 Título oficial MEP</div>
         <div class="pill">💻 100% en línea</div>
-        <div class="pill pill-orange">⏱️ Desde 3 meses</div>
+        <div class="pill pill-orange">📅 2 convocatorias al año</div>
         <div class="pill">🤝 Apoyo docente continuo</div>
       </div>
       <div class="hero-btns">
-        <a href="https://wa.me/50688888888?text=Hola,%20quiero%20información%20del%20programa%20de%20Tercer%20Ciclo" class="btn-primary">
+        <a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20del%20Tercer%20Ciclo" class="btn-primary">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.828L.057 23.855a.5.5 0 0 0 .609.61l6.214-1.49A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.807 9.807 0 0 1-5.012-1.375l-.36-.214-3.728.894.924-3.641-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
           Quiero inscribirme
         </a>
-        <a href="#modalidades" class="btn-outline">Ver modalidades y precios ↓</a>
+        <a href="#estructura" class="btn-outline">Ver el programa ↓</a>
       </div>
     </div>
 
+    <!-- Card del programa -->
     <div class="planes-card">
       <div class="planes-header">
-        <h3>Elige tu modalidad</h3>
-        <p>Ambas incluyen el mismo contenido completo</p>
+        <h3>Tercer Ciclo EGB Abierta</h3>
+        <p>Programa oficial · MEP Costa Rica</p>
+      </div>
+      <div class="anos-mini">
+        <div class="ano-mini">
+          <div class="ano-badge">7°</div>
+          <div class="ano-mini-label">Sétimo</div>
+        </div>
+        <span class="ano-sep">→</span>
+        <div class="ano-mini">
+          <div class="ano-badge">8°</div>
+          <div class="ano-mini-label">Octavo</div>
+        </div>
+        <span class="ano-sep">→</span>
+        <div class="ano-mini">
+          <div class="ano-badge">9°</div>
+          <div class="ano-mini-label">Noveno</div>
+        </div>
       </div>
       <div class="plan">
-        <div class="plan-badge basico">Básica</div>
-        <div class="plan-name">Plan Básico</div>
-        <div class="plan-duration">⏱️ Duración: 6 meses</div>
-        <div class="plan-price-item"><span class="plan-price-label">Matrícula</span><span class="plan-price-val">₡14.000</span></div>
-        <div class="plan-price-item"><span class="plan-price-label">Mensualidad</span><span class="plan-price-val highlight">₡12.500 / mes</span></div>
-        <div class="plan-mep">🏛️ Prepara para examen oficial MEP</div>
+        <div class="plan-badge intensivo">2 convocatorias al año</div>
+        <div class="plan-name">6 materias por año</div>
+        <div class="plan-duration">💻 100% en línea · A tu ritmo</div>
+        <div class="plan-mep">🏛️ Título oficial avalado por el MEP</div>
       </div>
-      <div class="plan">
-        <div class="plan-badge intensivo">Intensivo</div>
-        <div class="plan-name">Plan Intensivo</div>
-        <div class="plan-duration">⚡ Duración: 3 meses</div>
-        <div class="plan-price-item"><span class="plan-price-label">Matrícula</span><span class="plan-price-val">₡14.000</span></div>
-        <div class="plan-price-item"><span class="plan-price-label">Mensualidad</span><span class="plan-price-val highlight">₡12.500 / mes</span></div>
-        <div class="plan-mep">🏛️ Prepara para examen oficial MEP</div>
+      <div class="planes-convocatoria">
+        <span>📌</span>
+        <span>Consultá fechas y cupos disponibles por WhatsApp</span>
       </div>
     </div>
   </div>
@@ -93,8 +154,8 @@
 
 <!-- STATS -->
 <div class="stats">
-  <div><div class="stat-num">2</div><div class="stat-label">Modalidades disponibles</div></div>
-  <div><div class="stat-num">5<span>+</span></div><div class="stat-label">Materias cubiertas</div></div>
+  <div><div class="stat-num">3</div><div class="stat-label">Años (7°, 8° y 9°)</div></div>
+  <div><div class="stat-num">6</div><div class="stat-label">Materias por año</div></div>
   <div><div class="stat-num">100<span>%</span></div><div class="stat-label">En línea y flexible</div></div>
   <div><div class="stat-num">MEP</div><div class="stat-label">Título oficial avalado</div></div>
 </div>
@@ -118,46 +179,86 @@
     <div class="quien-card">
       <div class="quien-icon">🎯</div>
       <div>
-        <div class="quien-title">Quieres llegar al bachillerato</div>
+        <div class="quien-title">Querés llegar al bachillerato</div>
         <div class="quien-desc">El Tercer Ciclo aprobado es el requisito indispensable para poder presentar el examen de Bachillerato por Madurez del MEP.</div>
       </div>
     </div>
     <div class="quien-card">
       <div class="quien-icon">🏢</div>
       <div>
-        <div class="quien-title">Trabajas y necesitas flexibilidad</div>
-        <div class="quien-desc">Sin horarios fijos ni clases presenciales. Estudia cuando puedas, desde cualquier dispositivo con internet.</div>
+        <div class="quien-title">Trabajás y necesitás flexibilidad</div>
+        <div class="quien-desc">Sin horarios fijos ni clases presenciales. Estudiá cuando puedas, desde cualquier dispositivo con internet.</div>
       </div>
     </div>
     <div class="quien-card">
       <div class="quien-icon">👨‍👩‍👧</div>
       <div>
-        <div class="quien-title">Tienes responsabilidades familiares</div>
-        <div class="quien-desc">El programa se adapta a tu vida real. No necesitas reorganizar tu rutina para retomar tu educación.</div>
+        <div class="quien-title">Tenés responsabilidades familiares</div>
+        <div class="quien-desc">El programa se adapta a tu vida real. No necesitás reorganizar tu rutina para retomar tu educación.</div>
       </div>
     </div>
     <div class="quien-card">
       <div class="quien-icon">💼</div>
       <div>
-        <div class="quien-title">Buscas mejores oportunidades laborales</div>
+        <div class="quien-title">Buscás mejores oportunidades laborales</div>
         <div class="quien-desc">Muchos empleos exigen secundaria completa o en proceso. Dar este paso abre puertas concretas en el mercado laboral.</div>
       </div>
     </div>
     <div class="quien-card">
-      <div class="quien-icon">⚡</div>
+      <div class="quien-icon">📅</div>
       <div>
-        <div class="quien-title">Quieres avanzar rápido</div>
-        <div class="quien-desc">Con el Plan Intensivo puedes completar el Tercer Ciclo en solo 3 meses y continuar cuanto antes hacia el bachillerato.</div>
+        <div class="quien-title">Querés planificar bien tu examen</div>
+        <div class="quien-desc">Con dos convocatorias al año podés elegir el momento que mejor se adapte a tu preparación y disponibilidad.</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- QUÉ INCLUYE + MATERIAS -->
+<!-- ESTRUCTURA DEL PROGRAMA -->
+<section class="estructura-prog" id="estructura">
+  <div class="section-header">
+    <div class="section-eyebrow">Estructura del programa</div>
+    <h2 class="section-title">Tres años, seis materias, un objetivo</h2>
+    <p class="section-desc">El Tercer Ciclo cubre 7°, 8° y 9° con las mismas 6 asignaturas cada año, preparándote para el examen oficial del MEP.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="anos-grid">
+    <div class="ano-card">
+      <div class="ano-num">7°</div>
+      <div class="ano-name">Sétimo año</div>
+      <div class="ano-desc">Primer año del Tercer Ciclo. Base fundamental de todas las asignaturas del programa.</div>
+    </div>
+    <div class="ano-arrow">→</div>
+    <div class="ano-card">
+      <div class="ano-num">8°</div>
+      <div class="ano-name">Octavo año</div>
+      <div class="ano-desc">Segundo año. Consolidás y ampliás los conocimientos del 7° en cada materia.</div>
+    </div>
+    <div class="ano-arrow">→</div>
+    <div class="ano-card">
+      <div class="ano-num">9°</div>
+      <div class="ano-name">Noveno año</div>
+      <div class="ano-desc">Tercer año. Al aprobarlo completás el Tercer Ciclo y podés acceder al Bachillerato por Madurez.</div>
+    </div>
+  </div>
+  <div class="materias-banner">
+    <div class="materias-banner-title">Las 6 asignaturas en cada año</div>
+    <div class="materias-chips">
+      <div class="materia-chip">📖 Español</div>
+      <div class="materia-chip">🌎 Estudios Sociales</div>
+      <div class="materia-chip">➗ Matemáticas</div>
+      <div class="materia-chip">🌐 Inglés</div>
+      <div class="materia-chip">🔬 Ciencias</div>
+      <div class="materia-chip">⚖️ Formación Ciudadana</div>
+    </div>
+  </div>
+</section>
+
+<!-- QUÉ INCLUYE -->
 <section class="incluye" id="incluye">
   <div class="section-header">
     <div class="section-eyebrow">Contenido del programa</div>
-    <h2 class="section-title">Lo que incluye tu curso y lo que vas a estudiar</h2>
+    <h2 class="section-title">Lo que incluye tu curso</h2>
     <div class="divider"></div>
   </div>
   <div class="incluye-layout">
@@ -178,97 +279,43 @@
       <h3>Materias del programa</h3>
       <div class="materias-grid">
         <div class="materia-row"><div class="materia-icon">📖</div><div class="materia-name">Español</div><div class="materia-tag">MEP</div></div>
-        <div class="materia-row"><div class="materia-icon">➗</div><div class="materia-name">Matemáticas</div><div class="materia-tag">MEP</div></div>
         <div class="materia-row"><div class="materia-icon">🌎</div><div class="materia-name">Estudios Sociales</div><div class="materia-tag">MEP</div></div>
-        <div class="materia-row"><div class="materia-icon">🔬</div><div class="materia-name">Ciencias</div><div class="materia-tag">MEP</div></div>
+        <div class="materia-row"><div class="materia-icon">➗</div><div class="materia-name">Matemáticas</div><div class="materia-tag">MEP</div></div>
         <div class="materia-row"><div class="materia-icon">🌐</div><div class="materia-name">Inglés</div><div class="materia-tag">MEP</div></div>
+        <div class="materia-row"><div class="materia-icon">🔬</div><div class="materia-name">Ciencias</div><div class="materia-tag">MEP</div></div>
+        <div class="materia-row"><div class="materia-icon">⚖️</div><div class="materia-name">Formación Ciudadana</div><div class="materia-tag">MEP</div></div>
       </div>
       <div class="mep-note">
         <span>🏛️</span>
-        <div><strong>Alineado al programa oficial del MEP</strong>Todo el contenido está diseñado para que apruebes el examen de Tercer Ciclo del Ministerio de Educación Pública de Costa Rica y puedas continuar al bachillerato.</div>
+        <div><strong>Alineado al programa oficial del MEP</strong> Todo el contenido está diseñado para que aprobés el examen de Tercer Ciclo del Ministerio de Educación Pública y puedas continuar al bachillerato.</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- MODALIDADES Y PRECIOS -->
-<section class="modalidades" id="modalidades">
+<!-- CONVOCATORIAS -->
+<section class="convocatorias" id="convocatorias">
   <div class="section-header">
-    <div class="section-eyebrow">Modalidades y precios</div>
-    <h2 class="section-title">Elige el ritmo que mejor se adapta a tu vida</h2>
-    <p class="section-desc">Ambas modalidades cubren el mismo contenido completo. La diferencia está en el tiempo y la intensidad de estudio semanal.</p>
+    <div class="section-eyebrow">Convocatorias</div>
+    <h2 class="section-title">Dos oportunidades al año para examinarte</h2>
+    <p class="section-desc">El MEP realiza dos convocatorias anuales para el Tercer Ciclo EGB Abierta. Consultanos las fechas vigentes de matrícula y aplicación de pruebas.</p>
     <div class="divider"></div>
   </div>
-  <div class="modal-grid">
-
-    <div class="modal-card">
-      <div class="modal-header">
-        <div>
-          <div class="modal-tag">Plan Básico</div>
-          <div class="modal-name">6 Meses</div>
-          <div class="modal-duration">Ritmo tranquilo y sostenido</div>
-        </div>
-        <span style="font-size:2rem;">📚</span>
-      </div>
-      <div class="modal-body">
-        <div class="modal-price-block">
-          <div class="modal-price-row">
-            <span class="modal-price-label">Matrícula (única vez)</span>
-            <span class="modal-price-val">₡14.000</span>
-          </div>
-          <div class="modal-price-row">
-            <span class="modal-price-label">Mensualidad</span>
-            <span class="modal-price-val big">₡12.500 / mes</span>
-          </div>
-          <div class="modal-price-row">
-            <span class="modal-price-label" style="font-size:0.8rem;color:var(--muted);">Total estimado (6 meses)</span>
-            <span class="modal-price-val" style="font-size:0.88rem;color:var(--muted);">₡89.000</span>
-          </div>
-        </div>
-        <ul class="modal-perks">
-          <li>Ideal si trabajas o tienes otras responsabilidades</li>
-          <li>Avance progresivo y menor presión semanal</li>
-          <li>Tiempo suficiente para reforzar los temas más complejos</li>
-          <li>Mismo contenido completo que el plan intensivo</li>
-        </ul>
-        <a href="https://wa.me/50688888888?text=Hola,%20quiero%20inscribirme%20al%20Plan%20Básico%20de%20Tercer%20Ciclo" class="modal-cta">Inscribirme en Plan Básico</a>
-      </div>
+  <div class="conv-grid">
+    <div class="conv-card">
+      <div class="conv-eyebrow">Primera mitad del año</div>
+      <div class="conv-num">1ª</div>
+      <div class="conv-name">Primera Convocatoria</div>
+      <p class="conv-desc">Ideal para quienes empiezan a prepararse en los primeros meses del año. Consultá las fechas exactas de matrícula MEP y aplicación de pruebas por WhatsApp.</p>
+      <a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20de%20fechas%20del%20Tercer%20Ciclo" class="conv-cta">Consultar fechas</a>
     </div>
-
-    <div class="modal-card featured">
-      <div class="modal-header">
-        <div>
-          <div class="modal-tag">Plan Intensivo</div>
-          <div class="modal-name">3 Meses</div>
-          <div class="modal-duration">Máxima velocidad, mismo resultado</div>
-        </div>
-        <span style="font-size:2rem;">⚡</span>
-      </div>
-      <div class="modal-body">
-        <div class="modal-price-block">
-          <div class="modal-price-row">
-            <span class="modal-price-label">Matrícula (única vez)</span>
-            <span class="modal-price-val">₡14.000</span>
-          </div>
-          <div class="modal-price-row">
-            <span class="modal-price-label">Mensualidad</span>
-            <span class="modal-price-val big">₡12.500 / mes</span>
-          </div>
-          <div class="modal-price-row">
-            <span class="modal-price-label" style="font-size:0.8rem;color:var(--muted);">Total estimado (3 meses)</span>
-            <span class="modal-price-val" style="font-size:0.88rem;color:var(--muted);">₡51.500</span>
-          </div>
-        </div>
-        <ul class="modal-perks">
-          <li>Termina en la mitad del tiempo</li>
-          <li>Mayor carga semanal, resultados más rápidos</li>
-          <li>Ideal si tu examen MEP está próximo</li>
-          <li>Continúa al bachillerato en el menor tiempo posible</li>
-        </ul>
-        <a href="https://wa.me/50688888888?text=Hola,%20quiero%20inscribirme%20al%20Plan%20Intensivo%20de%20Tercer%20Ciclo" class="modal-cta">Inscribirme en Plan Intensivo</a>
-      </div>
+    <div class="conv-card conv-featured">
+      <div class="conv-eyebrow">Segunda mitad del año</div>
+      <div class="conv-num">2ª</div>
+      <div class="conv-name">Segunda Convocatoria</div>
+      <p class="conv-desc">Ideal para quienes inician su preparación a mitad de año. Consultá las fechas exactas de matrícula MEP y aplicación de pruebas por WhatsApp.</p>
+      <a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20de%20fechas%20del%20Tercer%20Ciclo" class="conv-cta">Consultar fechas</a>
     </div>
-
   </div>
 </section>
 
@@ -277,7 +324,7 @@
   <div class="section-header">
     <div class="section-eyebrow">Requisitos y ruta educativa</div>
     <h2 class="section-title">¿Qué necesito para inscribirme?</h2>
-    <p class="section-desc">El proceso de ingreso es simple, sin trámites complicados y sin límite de edad.</p>
+    <p class="section-desc">El proceso de ingreso es simple y sin trámites complicados.</p>
     <div class="divider"></div>
   </div>
   <div class="req-layout">
@@ -289,7 +336,7 @@
         <div class="req-card-body">
           <div class="req-item">
             <div class="req-dot"></div>
-            <div class="req-text"><strong>6° grado aprobado</strong> — Es el único requisito académico. Necesitas haber completado la primaria para iniciar el Tercer Ciclo.</div>
+            <div class="req-text"><strong>6° grado aprobado</strong> — Es el único requisito académico. Necesitás haber completado la primaria para iniciar el Tercer Ciclo.</div>
           </div>
           <div class="req-item">
             <div class="req-dot"></div>
@@ -297,7 +344,7 @@
           </div>
           <div class="req-item">
             <div class="req-dot"></div>
-            <div class="req-text"><strong>Sin documentos adicionales</strong> — No necesitas presentar papeles ni trámites especiales para inscribirte al curso con nosotros.</div>
+            <div class="req-text"><strong>Sin documentos adicionales</strong> — No necesitás presentar papeles ni trámites especiales para inscribirte al curso con nosotros.</div>
           </div>
           <div class="req-item">
             <div class="req-dot"></div>
@@ -306,7 +353,7 @@
         </div>
       </div>
       <div style="margin-top:16px; background: var(--blue-light); border: 1px solid rgba(27,63,191,0.2); border-radius:6px; padding:16px 18px; font-size:0.85rem; color:var(--text); line-height:1.6;">
-        🎓 <strong>¿Ya tienes el Tercer Ciclo?</strong> Entonces tu siguiente paso es el Bachillerato por Madurez. En Nexo también lo ofrecemos para que sigas avanzando sin cambiar de instituto.
+        🎓 <strong>¿Ya tenés el Tercer Ciclo?</strong> Entonces tu siguiente paso es el Bachillerato por Madurez. En Nexo también lo ofrecemos para que sigas avanzando sin cambiar de instituto.
         <a href="bachillerato.html" style="color:var(--blue); font-weight:700; text-decoration:none;"> Ver Bachillerato por Madurez →</a>
       </div>
     </div>
@@ -320,7 +367,7 @@
         </div>
         <div class="ruta-content">
           <div class="ruta-title">6° grado aprobado</div>
-          <div class="ruta-desc">Tu punto de partida. Con la primaria completa ya puedes comenzar.</div>
+          <div class="ruta-desc">Tu punto de partida. Con la primaria completa ya podés comenzar.</div>
         </div>
       </div>
       <div class="ruta-step">
@@ -330,7 +377,7 @@
         </div>
         <div class="ruta-content">
           <div class="ruta-title" style="color:var(--orange);">Tercer Ciclo (aquí estás)</div>
-          <div class="ruta-desc">Completa tu educación general básica con NEXO. Al aprobarlo, das el salto al bachillerato.</div>
+          <div class="ruta-desc">Completá 7°, 8° y 9° con NEXO. Al aprobarlo, das el salto al bachillerato.</div>
         </div>
       </div>
       <div class="ruta-step">
@@ -340,7 +387,7 @@
         </div>
         <div class="ruta-content">
           <div class="ruta-title" style="color:var(--muted);">Bachillerato por Madurez (Nexo)</div>
-          <div class="ruta-desc">Tu siguiente paso. Prepárate y presenta el examen oficial del MEP para obtener tu título de secundaria.</div>
+          <div class="ruta-desc">Tu siguiente paso. Prepárate y presentá el examen oficial del MEP para obtener tu título de secundaria.</div>
         </div>
       </div>
       <div class="ruta-step">
@@ -349,7 +396,7 @@
         </div>
         <div class="ruta-content">
           <div class="ruta-title" style="color:var(--muted);">Admisión Universitaria (Nexo)</div>
-          <div class="ruta-desc">Con el bachillerato en mano, prepárate para ingresar a la universidad de tu elección.</div>
+          <div class="ruta-desc">Con el bachillerato en mano, preparate para ingresar a la universidad de tu elección.</div>
         </div>
       </div>
     </div>
@@ -367,21 +414,21 @@
     <div class="step">
       <div class="step-circle">01</div>
       <div class="step-title">Contáctanos por WhatsApp</div>
-      <div class="step-desc">Escríbenos, cuéntanos tu situación y te orientamos sobre la modalidad más adecuada para vos.</div>
+      <div class="step-desc">Escribinos, contanos tu situación y te damos toda la información del programa y fechas disponibles.</div>
     </div>
     <div class="step">
       <div class="step-circle">02</div>
-      <div class="step-title">Elige tu modalidad</div>
-      <div class="step-desc">Plan Básico (6 meses) o Plan Intensivo (3 meses). Te ayudamos a elegir según tu disponibilidad y metas.</div>
+      <div class="step-title">Confirmá tu inscripción</div>
+      <div class="step-desc">Te enviamos los detalles del programa y confirmamos tu cupo para la convocatoria más próxima.</div>
     </div>
     <div class="step">
       <div class="step-circle">03</div>
-      <div class="step-title">Realiza tu pago</div>
-      <div class="step-desc">Paga la matrícula de ₡14.000 y la primera mensualidad de ₡12.500 de forma segura y en línea.</div>
+      <div class="step-title">Realizá tu pago</div>
+      <div class="step-desc">Completá tu pago de matrícula y primera mensualidad de forma segura. Te indicamos los detalles por WhatsApp.</div>
     </div>
     <div class="step">
       <div class="step-circle">04</div>
-      <div class="step-title">¡Comienza a estudiar!</div>
+      <div class="step-title">¡Comenzá a estudiar!</div>
       <div class="step-desc">Acceso inmediato a todo el contenido, material y equipo docente. Tu camino al bachillerato empieza hoy.</div>
     </div>
   </div>
@@ -397,35 +444,35 @@
   <div class="faq-grid">
     <details>
       <summary>¿El Tercer Ciclo que apruebo con NEXO es reconocido oficialmente?</summary>
-      <p>Sí. El programa prepara para el examen oficial del Ministerio de Educación Pública (MEP) de Costa Rica. Al aprobarlo, obtienes un reconocimiento formal que te habilita para presentar el examen de Bachillerato por Madurez y para otros procesos que requieran el Tercer Ciclo completado.</p>
+      <p>Sí. El programa prepara para el examen oficial del Ministerio de Educación Pública (MEP) de Costa Rica. Al aprobarlo, obtenés un reconocimiento formal que te habilita para presentar el examen de Bachillerato por Madurez y para otros procesos que requieran el Tercer Ciclo completado.</p>
     </details>
     <details>
       <summary>¿Necesito el 6° grado aprobado para inscribirme?</summary>
-      <p>Para inscribirte al curso en NEXO no necesitas presentar ningún documento. Sin embargo, para poder presentar el examen oficial del MEP sí es necesario tener la primaria completa (6° grado aprobado). Si tienes dudas sobre tu situación particular, contáctanos y te orientamos.</p>
-    </details>
-    <details>
-      <summary>¿Cuál es la diferencia entre el Plan Básico y el Intensivo?</summary>
-      <p>Ambos planes incluyen exactamente el mismo contenido completo. La diferencia está en el ritmo: el Plan Básico se desarrolla en 6 meses con una carga más tranquila, mientras que el Plan Intensivo comprime la preparación en 3 meses con mayor dedicación semanal. El precio de la mensualidad es el mismo en ambos.</p>
+      <p>Para inscribirte al curso en NEXO no necesitás presentar ningún documento. Sin embargo, para poder presentar el examen oficial del MEP sí es necesario tener la primaria completa (6° grado aprobado). Si tenés dudas sobre tu situación particular, contáctanos y te orientamos.</p>
     </details>
     <details>
       <summary>¿Cuántas horas semanales necesito dedicar al estudio?</summary>
-      <p>En el Plan Básico se recomienda entre 8 y 12 horas semanales. En el Plan Intensivo, entre 15 y 20 horas. No hay horarios fijos: tú decides cuándo y cómo organizar tu tiempo de estudio dentro de la semana.</p>
+      <p>Se recomienda entre 8 y 15 horas semanales según tu disponibilidad. No hay horarios fijos: vos decidís cuándo y cómo organizar tu tiempo de estudio, con acceso ilimitado a todo el material.</p>
+    </details>
+    <details>
+      <summary>¿Cuántas convocatorias hay al año y cómo me entero de las fechas?</summary>
+      <p>El MEP realiza dos convocatorias al año para el Tercer Ciclo EGB Abierta. Las fechas de matrícula y aplicación de pruebas varían cada año. Escribinos por WhatsApp y te informamos las fechas vigentes de la próxima convocatoria.</p>
     </details>
     <details>
       <summary>Si apruebo el Tercer Ciclo con NEXO, ¿puedo continuar al bachillerato en el mismo instituto?</summary>
-      <p>Sí. Instituto Nexo CR ofrece la ruta educativa completa: Tercer Ciclo, Bachillerato por Madurez y preparación para admisión universitaria. Puedes continuar tu camino sin cambiar de institución, con el mismo equipo que ya te acompañó.</p>
+      <p>Sí. Instituto Nexo CR ofrece la ruta educativa completa: Tercer Ciclo, Bachillerato por Madurez y preparación para admisión universitaria. Podés continuar tu camino sin cambiar de institución, con el mismo equipo que ya te acompañó.</p>
     </details>
     <details>
       <summary>¿Puedo estudiar desde el teléfono?</summary>
-      <p>Sí. El programa es 100% compatible con teléfonos, tabletas y computadoras. Solo necesitas conexión a internet para acceder a clases, materiales y simulacros en cualquier momento y desde cualquier lugar.</p>
+      <p>Sí. El programa es 100% compatible con teléfonos, tabletas y computadoras. Solo necesitás conexión a internet para acceder a clases, materiales y simulacros en cualquier momento y desde cualquier lugar.</p>
     </details>
     <details>
       <summary>¿El curso me inscribe al examen del MEP automáticamente?</summary>
-      <p>No. La inscripción al examen oficial se realiza directamente ante el MEP. Sin embargo, en NEXO te orientamos paso a paso sobre cómo hacer ese proceso para que llegues al examen sin ninguna complicación.</p>
+      <p>No. La inscripción al examen oficial se realiza directamente ante el MEP. Sin embargo, en NEXO te orientamos paso a paso sobre cómo hacer ese proceso para que llegués al examen sin ninguna complicación.</p>
     </details>
     <details>
       <summary>¿Qué pasa si no entiendo algún tema durante el curso?</summary>
-      <p>Tendrás acceso directo a docentes especializados en cada materia que resuelven tus dudas de forma oportuna. Además, las clases están grabadas para que puedas repasar cuantas veces necesites hasta dominar el tema.</p>
+      <p>Tendrás acceso directo a docentes especializados en cada materia que resuelven tus dudas de forma oportuna. Además, las clases están grabadas para que puedas repasar cuantas veces necesités hasta dominar el tema.</p>
     </details>
   </div>
 </section>
@@ -434,9 +481,9 @@
 <section class="cta-section">
   <div class="cta-bg"></div>
   <h2>Todo empieza con una <span>decisión</span></h2>
-  <p>El Tercer Ciclo es el primer gran paso. Da ese paso hoy y nosotros te acompañamos hasta que lo logres.</p>
+  <p>El Tercer Ciclo es el primer gran paso. Dalo hoy y nosotros te acompañamos hasta que lo logrés.</p>
   <div class="cta-btns">
-    <a href="https://wa.me/50688888888?text=Hola,%20quiero%20inscribirme%20al%20Tercer%20Ciclo%20en%20NEXO" class="btn-wa-lg">
+    <a href="https://wa.me/50660538556?text=Hola,%20quiero%20inscribirme%20al%20Tercer%20Ciclo%20en%20NEXO" class="btn-wa-lg">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.828L.057 23.855a.5.5 0 0 0 .609.61l6.214-1.49A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.807 9.807 0 0 1-5.012-1.375l-.36-.214-3.728.894.924-3.641-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
       Inscribirme por WhatsApp
     </a>
@@ -450,31 +497,39 @@
     <div>
       <div class="footer-brand">NEX<span>O</span></div>
       <p class="footer-tagline">Instituto educativo en línea comprometido con tu crecimiento académico y personal en Costa Rica.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/InstitutoNexoCR" target="_blank" rel="noopener" aria-label="Facebook de Instituto Nexo CR" class="social-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/instituto_nexocr/" target="_blank" rel="noopener" aria-label="Instagram de Instituto Nexo CR" class="social-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+      </div>
     </div>
     <div class="footer-col">
       <h4>Programas</h4>
       <a href="bachillerato.html">Bachillerato por Madurez</a>
-      <a href="tercerciclo.html">Tercer Ciclo</a>
+      <a href="tercer-ciclo.html">Tercer Ciclo</a>
       <a href="admision.html">Admisión Universitaria</a>
-      <a href="ingles.html">Inglés</a>
     </div>
     <div class="footer-col">
       <h4>Institución</h4>
-      <a href="../index.html#nosotros">Quiénes somos</a>
+      <a href="nosotros.html">Quiénes somos</a>
       <a href="../index.html#proceso">¿Cómo funciona?</a>
-      <a href="https://wa.me/50688888888">Contáctanos</a>
+      <a href="https://wa.me/50660538556">Contáctanos</a>
     </div>
   </div>
   <div class="footer-bottom">
     <p>© 2025 Instituto Nexo CR · Todo empieza con una decisión</p>
-    <p>WhatsApp: +506 8888-8888</p>
+    <p>WhatsApp: +506 6053-8556</p>
   </div>
 </footer>
 
 <!-- FLOAT WA -->
-<a href="https://wa.me/50688888888?text=Hola,%20quiero%20información%20del%20Tercer%20Ciclo" class="wa-float">
+<a href="https://wa.me/50660538556?text=Hola,%20quiero%20información%20del%20Tercer%20Ciclo" class="wa-float" aria-label="Contactar por WhatsApp">
   <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.828L.057 23.855a.5.5 0 0 0 .609.61l6.214-1.49A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.807 9.807 0 0 1-5.012-1.375l-.36-.214-3.728.894.924-3.641-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
 </a>
 
+<script src="../js/nav.js" defer></script>
 </body>
 </html>

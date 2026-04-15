@@ -4,7 +4,7 @@
    Instituto Nexo CR
    ═══════════════════════════════════════════════ */
 
-/* ── PLANES CARD (mismo que bachillerato) ── */
+/* ── PLANES CARD ── */
 .planes-card { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; min-width: 300px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
 .planes-header { background: var(--blue); color: var(--white); padding: 18px 24px; }
 .planes-header h3 { font-family: 'Merriweather', serif; font-size: 0.95rem; font-weight: 700; margin-bottom: 2px; }
@@ -12,15 +12,66 @@
 .plan { padding: 20px 24px; border-bottom: 1px solid var(--border); }
 .plan:last-child { border-bottom: none; }
 .plan-badge { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 9px; border-radius: 20px; margin-bottom: 8px; }
-.plan-badge.basico    { background: var(--blue-light);   color: var(--blue); }
 .plan-badge.intensivo { background: var(--orange-light); color: var(--orange); }
 .plan-name { font-weight: 700; font-size: 1rem; color: var(--text); margin-bottom: 4px; }
-.plan-duration { font-size: 0.83rem; color: var(--muted); margin-bottom: 12px; }
-.plan-price-item { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; margin-bottom: 4px; }
-.plan-price-label { color: var(--muted); }
-.plan-price-val { font-weight: 700; color: var(--text); }
-.plan-price-val.highlight { color: var(--blue); font-size: 1rem; }
+.plan-duration { font-size: 0.83rem; color: var(--muted); margin-bottom: 12px; display: flex; align-items: center; gap: 5px; }
 .plan-mep { display: flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 0.78rem; color: var(--muted); background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 6px 10px; }
+
+/* ── AÑOS MINI (hero card) ── */
+.anos-mini { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 18px 24px; border-bottom: 1px solid var(--border); background: var(--white); }
+.ano-mini { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.ano-badge { width: 44px; height: 44px; border-radius: 50%; background: var(--blue); color: var(--white); font-family: 'Merriweather', serif; font-weight: 900; font-size: 1rem; display: flex; align-items: center; justify-content: center; }
+.ano-mini-label { font-size: 0.72rem; color: var(--muted); font-weight: 600; }
+.ano-sep { font-size: 1.1rem; color: var(--border); font-weight: 700; }
+
+/* ── CONVOCATORIA BADGE EN HERO ── */
+.planes-convocatoria { background: var(--orange-light); border-top: 1px solid rgba(232,69,17,0.2); padding: 12px 24px; display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--orange); }
+.planes-convocatoria strong { font-weight: 700; }
+
+/* ── ESTRUCTURA DEL PROGRAMA ── */
+.estructura-prog { background: var(--white); border-bottom: 1px solid var(--border); }
+
+.anos-grid { display: flex; align-items: stretch; gap: 0; margin-bottom: 32px; }
+@media (max-width: 680px) { .anos-grid { flex-direction: column; } }
+
+.ano-card { flex: 1; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 28px 22px; text-align: center; transition: box-shadow 0.2s, border-color 0.2s; }
+.ano-card:hover { border-color: var(--blue); box-shadow: 0 4px 18px rgba(27,63,191,0.1); }
+
+.ano-num { font-family: 'Merriweather', serif; font-size: 2.4rem; font-weight: 900; color: var(--blue); line-height: 1; margin-bottom: 6px; }
+.ano-name { font-weight: 700; font-size: 0.95rem; color: var(--text); margin-bottom: 10px; }
+.ano-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.6; }
+
+.ano-arrow { display: flex; align-items: center; padding: 0 12px; font-size: 1.5rem; color: var(--border); flex-shrink: 0; }
+@media (max-width: 680px) { .ano-arrow { padding: 8px 0; justify-content: center; transform: rotate(90deg); } }
+
+.materias-banner { background: var(--blue); border-radius: 10px; padding: 26px 28px; }
+.materias-banner-title { font-family: 'Merriweather', serif; font-size: 0.9rem; font-weight: 700; color: rgba(255,255,255,0.7); text-align: center; margin-bottom: 18px; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.75rem; }
+.materias-chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.materia-chip { background: rgba(255,255,255,0.12); color: var(--white); border: 1px solid rgba(255,255,255,0.2); border-radius: 30px; padding: 8px 18px; font-size: 0.88rem; font-weight: 600; display: flex; align-items: center; gap: 6px; transition: background 0.2s; }
+.materia-chip:hover { background: rgba(255,255,255,0.2); }
+
+/* ── CONVOCATORIAS ── */
+.convocatorias { background: var(--bg); border-bottom: 1px solid var(--border); }
+.conv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 640px) { .conv-grid { grid-template-columns: 1fr; } }
+
+.conv-card { background: var(--white); border: 2px solid var(--border); border-radius: 10px; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px; transition: box-shadow 0.2s; }
+.conv-card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.09); }
+.conv-card.conv-featured { border-color: var(--orange); }
+
+.conv-eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.conv-featured .conv-eyebrow { color: var(--orange); }
+
+.conv-num { font-family: 'Merriweather', serif; font-size: 3rem; font-weight: 900; line-height: 1; color: var(--blue); }
+.conv-featured .conv-num { color: var(--orange); }
+
+.conv-name { font-family: 'Merriweather', serif; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.conv-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.65; flex: 1; }
+
+.conv-cta { display: block; text-align: center; margin-top: 8px; background: var(--blue); color: var(--white); font-weight: 700; font-size: 0.93rem; padding: 12px 20px; border-radius: 4px; text-decoration: none; transition: background 0.2s; }
+.conv-cta:hover { background: var(--blue-dark); }
+.conv-featured .conv-cta { background: var(--orange); }
+.conv-featured .conv-cta:hover { background: #c93a0e; }
 
 /* ── ANIMACIÓN ── */
 .hero-content { animation: fadeUp 0.6s ease both; }
